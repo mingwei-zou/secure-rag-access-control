@@ -1,0 +1,119 @@
+{
+  "source": "Synthetic user-hours, offline benchmark",
+  "seed": 1729,
+  "features": [
+    "requests",
+    "denied_fraction",
+    "departments",
+    "sensitive_fraction",
+    "after_hours"
+  ],
+  "train_windows": 2240,
+  "validation_windows": 1120,
+  "test_windows": 1120,
+  "test_positives": 74,
+  "test_by_scenario": {
+    "routine": 843,
+    "quarterly_review": 114,
+    "onboarding": 89,
+    "unusual_denials": 35,
+    "unusual_collection": 39
+  },
+  "models": [
+    {
+      "name": "Rule baseline",
+      "threshold": 5,
+      "tp": 32,
+      "fp": 53,
+      "tn": 993,
+      "fn": 42,
+      "precision": 0.376471,
+      "recall": 0.432432,
+      "f1": 0.402516,
+      "false_positive_rate": 0.050669,
+      "alerts_by_scenario": {
+        "routine": 0,
+        "quarterly_review": 11,
+        "onboarding": 42,
+        "unusual_denials": 23,
+        "unusual_collection": 9
+      }
+    },
+    {
+      "name": "Isolation Forest",
+      "threshold": 0.560796004604147,
+      "tp": 52,
+      "fp": 92,
+      "tn": 954,
+      "fn": 22,
+      "precision": 0.361111,
+      "recall": 0.702703,
+      "f1": 0.477064,
+      "false_positive_rate": 0.087954,
+      "alerts_by_scenario": {
+        "routine": 20,
+        "quarterly_review": 48,
+        "onboarding": 24,
+        "unusual_denials": 24,
+        "unusual_collection": 28
+      }
+    },
+    {
+      "name": "Logistic regression",
+      "threshold": 0.7854567966775582,
+      "tp": 55,
+      "fp": 55,
+      "tn": 991,
+      "fn": 19,
+      "precision": 0.5,
+      "recall": 0.743243,
+      "f1": 0.597826,
+      "false_positive_rate": 0.052581,
+      "alerts_by_scenario": {
+        "routine": 0,
+        "quarterly_review": 43,
+        "onboarding": 12,
+        "unusual_denials": 25,
+        "unusual_collection": 30
+      }
+    },
+    {
+      "name": "Gradient boosting",
+      "threshold": 0.2274702295858212,
+      "tp": 52,
+      "fp": 44,
+      "tn": 1002,
+      "fn": 22,
+      "precision": 0.541667,
+      "recall": 0.702703,
+      "f1": 0.611765,
+      "false_positive_rate": 0.042065,
+      "alerts_by_scenario": {
+        "routine": 1,
+        "quarterly_review": 27,
+        "onboarding": 16,
+        "unusual_denials": 26,
+        "unusual_collection": 26
+      }
+    }
+  ],
+  "rule_sensitivity": {
+    "name": "Validation-tuned denial count",
+    "threshold": 4,
+    "tp": 38,
+    "fp": 74,
+    "tn": 972,
+    "fn": 36,
+    "precision": 0.339286,
+    "recall": 0.513514,
+    "f1": 0.408602,
+    "false_positive_rate": 0.070746,
+    "alerts_by_scenario": {
+      "routine": 0,
+      "quarterly_review": 21,
+      "onboarding": 53,
+      "unusual_denials": 26,
+      "unusual_collection": 12
+    }
+  }
+}
