@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SecureRAG · Access console</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <svg aria-hidden="true" viewBox="0 0 40 42" width="34" height="36">
+        <path fill="#69f4d3" d="M20 1 39 11 20 21 1 11Z"/>
+        <path fill="#1ebfa1" d="M1 16 20 26 39 16V23L20 33 1 23Z"/>
+        <path fill="#fff" d="M1 28 20 38 39 28V32L20 42 1 32Z"/>
+      </svg>
+      SecureRAG
+    </div>
+    <nav id="tabs" aria-label="Console sections"></nav>
+    <a class="replay" href="/replay" target="_blank" rel="noopener">Replay demo ↗</a>
+    <button id="logout" class="subtle" hidden>Sign out</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="notice" role="status" hidden></div>
+  <div id="welcome">
+    <div class="intro">
+      <div class="label signal">Access control lab</div>
+      <h1>Who can read the <br>incident report?</h1>
+      <p>Search the same knowledge base as different employees. See which sources reach the answer when temporary access expires.</p>
+      <a class="link" href="/replay" target="_blank" rel="noopener">Watch the one-second change ↗</a>
+      <p class="hint">Open the recorded example without signing in.</p>
+    </div>
+    <section class="card entry">
+      <h2>Sign in to the console</h2>
+      <p>Use the credentials printed when the server started.</p>
+      <form id="login" autocomplete="off">
+        <label>Demo account
+          <select id="username">
+            <option value="alex">alex · Staff</option>
+            <option value="robin">robin · Grant administrator</option>
+            <option value="jo">jo · Analyst &amp; responder</option>
+            <option value="pat">pat · Legal counsel</option>
+          </select>
+        </label>
+        <label>Password
+          <input type="password" id="password" required autocomplete="off" placeholder="Paste the account password">
+        </label>
+        <button type="submit">Sign in <span>→</span></button>
+      </form>
+      <div class="hint small">Your session stays in this tab. Reloading signs you out here.</div>
+    </section>
+  </div>
+
+  <div id="console" hidden>
+    <div class="head">
+      <div>
+        <div class="label signal" id="identity"></div>
+        <h1 id="page-title" tabindex="-1"></h1>
+      </div>
+      <span class="timer" id="session-end"></span>
+    </div>
+
+    <section id="search-view" hidden>
+      <form id="search" class="card">
+        <div class="fields">
+          <label class="wide">Search terms
+            <input type="search" id="query" required maxlength="200" autocomplete="off" value="orion outage update">
+          </label>
+          <label>Ranking
+            <select id="mode">
+              <option value="vector">Vector</option>
+              <option value="keyword">Keyword</option>
+            </select>
+          </label>
+          <label>Top K
+            <select id="limit">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option>
+            </select>
+          </label>
+          <button type="submit">Search <span>→</span></button>
+        </div>
+        <div class="examples">
+          <span class="hint">Try a query</span>
+          <button class="chip" type="button">orion outage update</button>
+          <button class="chip" type="button">offsite connectivity</button>
+          <button class="chip" type="button">audit log retention</button>
+        </div>
+      </form>
+      <div id="response" aria-live="polite"></div>
+    </section>
+
+    <section id="grants-view" hidden>
+      <form id="grants" class="card">
+        <h2>Issue temporary access</h2>
+        <p>Choose an employee and one document. A new grant replaces the existing window for that pair.</p>
+        <div class="fields">
+          <label>Employee<select id="employee" required></select></label>
+          <label class="wide">Document<select id="document" required></select></label>
+          <label>Duration
+            <select id="duration">
+              <option value="10">10 seconds</option>
+              <option value="30" selected>30 seconds</option>
+              <option value="60">1 minute</option>
+              <option value="300">5 minutes</option>
+              <option value="3600">1 hour</option>
+            </select>
+          </label>
+          <button type="submit">Grant access</button>
+        </div>
+      </form>
+      <div class="section-bar">
+        <h2>Active grants</h2>
+        <button class="secondary" id="refresh-grants">Refresh</button>
+      </div>
+      <div id="active-grants"></div>
+      <p class="hint">Revoking a grant leaves any independent role permissions in place. Run the search again to check the new decision.</p>
+    </section>
+
+    <section id="audit-view" hidden>
+      <div class="section-bar">
+        <h2>Rule alerts</h2>
+        <div class="actions">
+          <button id="refresh-audit" class="secondary">Refresh</button>
+          <button id="export">Export NDJSON ↓</button>
+        </div>
+      </div>
+      <div id="alerts"></div>
+      <div class="section-bar">
+        <h2>Recent events</h2>
+        <span id="last-check" class="hint"></span>
+      </div>
+      <div id="events"></div>
+    </section>
+  </div>
+</main>
+<footer class="wrap">
+  <span>Synthetic data only</span>
+  <span>SecureRAG / Access console</span>
+</footer>
+</body>
+</html>
