@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureRAG · One second at the access boundary</title>
+<style>
+*{box-sizing:border-box} body{--ink:#102639;--accent:#006c62;--mint:#64f2d0;--muted:#516677;--rule:#d8e2e4;
+margin:0;background:#f3f6f6;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header div,footer{width:min(1080px,92%);margin:auto}
+header{background:var(--ink);color:#fff}header div,.line{display:flex;align-items:center;gap:14px}
+header div{height:68px}header b{font-size:21px;letter-spacing:-.7px}header small{color:#acd0d4;margin-left:auto}
+main{padding:40px 0 12px}h1,h2,p{margin:0}h1{font-size:clamp(32px,4.3vw,55px);line-height:1.14;letter-spacing:-.045em;margin:8px 0 13px}h2{font-size:21px;letter-spacing:-.5px}
+p{color:var(--muted)}.eyebrow,small,code,time,th,.pill,.num{font:600 12px/1.5 ui-monospace,"Cascadia Mono",Consolas,monospace}
+.eyebrow,small,th{letter-spacing:1.3px;text-transform:uppercase}.eyebrow{color:var(--accent)}
+.box{border:1px solid var(--rule);border-radius:14px;background:white;overflow:hidden}
+.query{margin-top:28px;border-radius:14px 14px 0 0;background:var(--ink);color:#fff;padding:20px 26px;flex-wrap:wrap}
+.query code{font-size:18px;color:var(--mint)}.query small{color:#b6ccdc}.query span{margin-left:auto;font-size:14px;color:#d5e2e9}
+input{width:1px;height:1px;opacity:.001;position:absolute}
+.times{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);border-top:none}
+.times label{cursor:pointer;padding:17px 10px;background:white;text-align:center;border-bottom:4px solid transparent}
+.times label+label{border-left:1px solid var(--rule)}time{font-size:20px;display:block}.times span{font-size:13px;color:var(--muted)}.times label:hover{background:#f2fcfa}
+#a:checked~.times [for=a],#b:checked~.times [for=b],#c:checked~.times [for=c],#d:checked~.times [for=d]{background:#d8faf0;border-bottom-color:#00937e;color:#00584d}
+#a:focus-visible~.times [for=a],#b:focus-visible~.times [for=b],#c:focus-visible~.times [for=c],#d:focus-visible~.times [for=d]{outline:3px solid #385acf;outline-offset:-3px}
+.frame{display:none;grid-template-columns:1.22fr 1fr;border-radius:0 0 14px 14px;border-top:none}
+#a:checked~.a,#b:checked~.b,#c:checked~.c,#d:checked~.d{display:grid}
+article,aside,.panel{padding:25px 28px}aside{border-left:1px solid var(--rule);background:#fbfcfc}aside p{margin:12px 0;font-size:15px}article h2,aside h2{margin-top:5px}
+.hit{padding:16px 0}.hit+.hit{border-top:1px solid var(--rule)}.hit p{margin-top:6px;font-size:15px}
+.pill,code{color:#00655c}.pill{display:inline-block;background:#dcf6ee;padding:3px 7px;border-radius:5px;margin-right:8px}
+.proof{border-top:1px solid var(--rule);padding:13px 0 0;font-size:14px;color:var(--muted)}.proof b{display:block;color:var(--ink);margin-bottom:4px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr 1fr;margin-top:24px}.panel h2{margin:5px 0 14px}.panel p{font-size:14px;margin-top:14px}
+.meter{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:14px;margin-top:12px}.num{font-size:15px}meter{grid-column:1/-1;width:100%;height:16px;appearance:none;background:none;border:0}
+meter::-webkit-meter-bar{background:#ecf1f2;border:0;height:8px}meter::-webkit-meter-optimum-value{background:#007f72;border-radius:6px}meter::-moz-meter-bar{background:#007f72}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:right;padding:9px 3px;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}th{color:var(--muted);letter-spacing:.4px}
+footer{margin:16px auto 36px;color:var(--muted);font-size:13px}a{color:var(--accent);font-weight:650}a:hover{text-decoration-thickness:2px}
+@media(max-width:780px){main{padding-top:26px}.frame,.grid{grid-template-columns:1fr}.query span{width:100%}.query{gap:6px;padding:15px}
+.times{grid-template-columns:1fr 1fr}.times label{padding:12px 3px}time{font-size:17px}aside{border-left:0;border-top:1px solid var(--rule)}
+article,aside,.panel{padding:20px}header small{font-size:10px;letter-spacing:.3px}header div{gap:8px}.query code{font-size:16px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div><svg aria-hidden="true" width="30" height="32" viewBox="0 0 40 42"><path fill="#69f4d3" d="M20 1 39 11 20 21 1 11Z"/><path fill="#1ebfa1" d="M1 16 20 26 39 16V23L20 33 1 23Z"/><path fill="#fff" d="M1 28 20 38 39 28V32L20 42 1 32Z"/></svg><b>SecureRAG</b><small>Offline replay · Synthetic data</small></div></header>
+<main>
+<div class="eyebrow">Document access &nbsp;/&nbsp; 15 Jan 2027 · UTC</div>
+<h1>One second changes the answer.</h1>
+<p>Alex has temporary access to an incident report until 10:00. Select a time to replay the same search.</p>
+<div class="query line"><small>Query</small><code>orion outage update</code><span>Alex &nbsp; / &nbsp; Staff &nbsp; · &nbsp; Top 2 &nbsp; · &nbsp; Keyword</span></div>
+<input id="a" name="time" type="radio"><input id="b" name="time" type="radio"><input id="c" name="time" type="radio" checked><input id="d" name="time" type="radio">
+<div class="times">
+<label for="a"><time>08:59:59</time><span>Before access</span></label>
+<label for="b"><time>09:00:00</time><span>Grant begins</span></label>
+<label for="c"><time>09:59:59</time><span>Last valid second</span></label>
+<label for="d"><time>10:00:00</time><span>Grant expires</span></label>
+</div>
+<!-- BEGIN MEASURED OUTPUT -->
+<div class="box frame a">
+<article><div class="eyebrow">Employee view · 08:59:59</div><h2>Returned sources (1)</h2><div class="hit"><span class="pill">GEN-01</span><b>Orion service bulletin</b><p>The service is back online.</p></div></article>
+<aside><div class="eyebrow">Analyst view · Request #1</div><h2>The grant has not started</h2>
+<p>Staff access covers the bulletin. Neither incident notes nor legal drafts may enter this request.</p><div class="proof"><b>Why access was allowed</b><code>GEN-01 / role:staff</code></div></aside></div>
+<div class="box frame b">
+<article><div class="eyebrow">Employee view · 09:00:00</div><h2>Returned sources (2)</h2><div class="hit"><span class="pill">SEC-07</span><b>Orion outage notes</b><p>The response team is reviewing a configuration change.</p></div><div class="hit"><span class="pill">GEN-01</span><b>Orion service bulletin</b><p>The service is back online.</p></div></article>
+<aside><div class="eyebrow">Analyst view · Request #2</div><h2>The grant takes effect</h2>
+<p>The start time is inclusive. The temporary grant adds one document to the pool before ranking.</p><div class="proof"><b>Why access was allowed</b><code>SEC-07 / temporary &nbsp; · &nbsp; GEN-01 / role:staff</code></div></aside></div>
+<div class="box frame c">
+<article><div class="eyebrow">Employee view · 09:59:59</div><h2>Returned sources (2)</h2><div class="hit"><span class="pill">SEC-07</span><b>Orion outage notes</b><p>The response team is reviewing a configuration change.</p></div><div class="hit"><span class="pill">GEN-01</span><b>Orion service bulletin</b><p>The service is back online.</p></div></article>
+<aside><div class="eyebrow">Analyst view · Request #3</div><h2>One second left</h2>
+<p>The response notes are still eligible. Select 10:00:00 to see what remains after the server rechecks access.</p><div class="proof"><b>Why access was allowed</b><code>SEC-07 / temporary &nbsp; · &nbsp; GEN-01 / role:staff</code></div></aside></div>
+<div class="box frame d">
+<article><div class="eyebrow">Employee view · 10:00:00</div><h2>Returned sources (1)</h2><div class="hit"><span class="pill">GEN-01</span><b>Orion service bulletin</b><p>The service is back online.</p></div></article>
+<aside><div class="eyebrow">Analyst view · Request #4</div><h2>The grant has expired</h2>
+<p>The upper bound is exclusive. The next search removes the incident notes from both the answer and its citations. The staff bulletin remains.</p><div class="proof"><b>Why access was allowed</b><code>GEN-01 / role:staff</code></div></aside></div>
+<div class="grid">
+<section class="box panel"><div class="eyebrow">Retrieval · 48 requests</div><h2>Recall@2 on 36 answerable requests</h2>
+<div class="meter">Keywords · filter after<span class="num">61.1%</span><meter aria-label="Keywords · filter after" max="1" value="0.6111">61.1%</meter></div><div class="meter">Keywords · filter first<span class="num">75.0%</span><meter aria-label="Keywords · filter first" max="1" value="0.75">75.0%</meter></div><div class="meter">Aliases + TF-IDF · filter first<span class="num">94.4%</span><meter aria-label="Aliases + TF-IDF · filter first" max="1" value="0.9444">94.4%</meter></div>
+<p>Both keyword methods returned zero unauthorized hits. Filtering first preserves eligible matches that would fall below the global cutoff.</p>
+<p>Aliases alone matched the TF-IDF score. All methods correctly returned nothing on 10 of 12 empty cases.</p></section>
+<section class="box panel"><div class="eyebrow">Offline detection · 1,120 held-out hours</div>
+<h2>Which alerts need review?</h2><table><thead><tr><th>Method</th><th>TP</th><th>FP</th><th>F1</th></tr></thead><tbody><tr><td>Rule baseline</td><td>32</td><td>53</td><td>0.403</td></tr><tr><td>Isolation Forest</td><td>52</td><td>92</td><td>0.477</td></tr><tr><td>Logistic regression</td><td>55</td><td>55</td><td>0.598</td></tr><tr><td>Gradient boosting</td><td>52</td><td>44</td><td>0.612</td></tr></tbody></table>
+<p>TP counts detected anomalies out of 74. FP counts false alarms. Quarterly reviews explain 27 of the 44 false alarms from gradient boosting.</p></section></div>
+<!-- END MEASURED OUTPUT -->
+</main>
+<footer>Recorded from the SQLite fixtures. This page contains all four examples and never queries the live console.
+<a href="https://github.com/mingwei-zou/secure-rag-access-control">View source and tests on GitHub ↗</a></footer>
+</body>
+</html>
