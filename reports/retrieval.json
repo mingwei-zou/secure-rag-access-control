@@ -1,0 +1,47 @@
+{
+  "k": 2,
+  "documents": 16,
+  "requests": 48,
+  "distinct_queries": 34,
+  "answerable": 36,
+  "unanswerable": 12,
+  "scope_mismatches": 0,
+  "methods": {
+    "keyword_post": {
+      "recall_at_2": 0.6111,
+      "correct_empty": 10,
+      "empty_accuracy": 0.8333,
+      "returned_results": 28,
+      "micro_precision": 0.8929,
+      "unauthorized_results": 0,
+      "unauthorized_ranker_inputs": 311
+    },
+    "keyword_pre": {
+      "recall_at_2": 0.75,
+      "correct_empty": 10,
+      "empty_accuracy": 0.8333,
+      "returned_results": 35,
+      "micro_precision": 0.9143,
+      "unauthorized_results": 0,
+      "unauthorized_ranker_inputs": 0
+    },
+    "vector_pre": {
+      "recall_at_2": 0.9444,
+      "correct_empty": 10,
+      "empty_accuracy": 0.8333,
+      "returned_results": 42,
+      "micro_precision": 0.9286,
+      "unauthorized_results": 0,
+      "unauthorized_ranker_inputs": 0
+    }
+  },
+  "normalized_control": {
+    "recall_at_2": 0.9444,
+    "correct_empty": 10,
+    "empty_accuracy": 0.8333,
+    "returned_results": 42,
+    "micro_precision": 0.9286,
+    "unauthorized_results": 0,
+    "unauthorized_ranker_inputs": 0
+  }
+}
