@@ -1,0 +1,12 @@
+# Python 3.12. The small CLI demo and retrieval benchmark need only the standard library.
+fastapi==0.141.1
+pydantic==2.13.4
+starlette==1.6.0
+uvicorn==0.52.1
+httpx==0.28.1
+PyJWT==2.13.0
+# Only the offline detection experiment and its tests need these.
+numpy==2.3.5
+scikit-learn==1.8.0
+scipy==1.17.0
+threadpoolctl==3.6.0
