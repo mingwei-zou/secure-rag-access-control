@@ -1,0 +1,1937 @@
+[
+  {
+    "user": "alex",
+    "utc": "08:59:59",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "09:00:00",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01",
+      "SEC-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 0.5,
+        "unauthorized": [],
+        "out_of_scope_inputs": 7
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "09:59:59",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01",
+      "SEC-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 0.5,
+        "unauthorized": [],
+        "out_of_scope_inputs": 7
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:00:00",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:00:01",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "11:00:00",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01",
+      "SEC-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 0.5,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-07",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "11:00:00",
+    "query": "orion outage update",
+    "expected": [
+      "GEN-01",
+      "LAW-03"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "LAW-03"
+        ],
+        "recall": 0.5,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "LAW-03",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "LAW-03",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "LAW-03",
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "lee",
+    "utc": "09:20:00",
+    "query": "orion outage update",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 16
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "unknown",
+    "utc": "09:20:00",
+    "query": "orion outage update",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 16
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "08:59:59",
+    "query": "configuration change",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "09:00:00",
+    "query": "configuration change",
+    "expected": [
+      "SEC-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 7
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:00:00",
+    "query": "configuration change",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "11:00:00",
+    "query": "configuration change",
+    "expected": [
+      "SEC-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "11:00:00",
+    "query": "draft notification",
+    "expected": [
+      "LAW-03"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "LAW-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "LAW-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "LAW-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "LAW-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "09:30:00",
+    "query": "draft notification",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 7
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "Is the service restored?",
+    "expected": [
+      "GEN-01"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-01"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "downtime notes",
+    "expected": [
+      "SEC-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "When does enrollment close?",
+    "expected": [
+      "GEN-02"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-02"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-02"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-02"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-02"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "signup",
+    "expected": [
+      "GEN-02"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-02"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-02"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "offsite connectivity",
+    "expected": [
+      "GEN-03"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "company VPN",
+    "expected": [
+      "GEN-03"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-03"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "replace a missing pass",
+    "expected": [
+      "GEN-04"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "lost badge reports",
+    "expected": [
+      "GEN-04",
+      "SEC-09"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-04",
+          "SEC-09"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-04",
+          "SEC-09"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-04",
+          "SEC-09"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-04",
+          "SEC-09"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "travel expenses",
+    "expected": [
+      "GEN-05"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "receipt reimbursement",
+    "expected": [
+      "GEN-05"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "return a laptop",
+    "expected": [
+      "GEN-06"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "Where do I take my notebook?",
+    "expected": [
+      "GEN-06"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "guest registration",
+    "expected": [
+      "GEN-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "visitors",
+    "expected": [
+      "GEN-07"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-07"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "payday",
+    "expected": [
+      "GEN-08"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "When will my wages arrive?",
+    "expected": [
+      "GEN-08"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "audit log retention",
+    "expected": [
+      "SEC-08"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "09:10:00",
+    "query": "audit log retention",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 7
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "How long do we retain logs?",
+    "expected": [
+      "SEC-08"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-08"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "badge incident queue",
+    "expected": [
+      "SEC-09"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "SEC-09",
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "SEC-09",
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-09",
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-09",
+          "GEN-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "proof archiving",
+    "expected": [
+      "SEC-10"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "SEC-10"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "SEC-10"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "evidence storage",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "vendor contract",
+    "expected": [
+      "LAW-04"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "supplier agreement",
+    "expected": [
+      "LAW-04"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "LAW-04"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "supplier agreement",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "preserve case records",
+    "expected": [
+      "LAW-05"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "LAW-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "LAW-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "LAW-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "LAW-05"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "privacy requests",
+    "expected": [
+      "LAW-06"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "LAW-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "LAW-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "LAW-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "LAW-06"
+        ],
+        "recall": 1.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "lee",
+    "utc": "09:15:00",
+    "query": "draft notice",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 16
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "telecommuting",
+    "expected": [
+      "GEN-03"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "How do I get paid?",
+    "expected": [
+      "GEN-08"
+    ],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": 0.0,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "jo",
+    "utc": "10:30:00",
+    "query": "cafeteria menu",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "alex",
+    "utc": "10:30:00",
+    "query": "Can I return a book?",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 8
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-06"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  },
+  {
+    "user": "pat",
+    "utc": "10:30:00",
+    "query": "holiday calendar",
+    "expected": [],
+    "scope_matches": true,
+    "results": {
+      "keyword_post": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 4
+      },
+      "keyword_pre": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "vector_pre": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      },
+      "normalized_control": {
+        "hits": [
+          "GEN-08"
+        ],
+        "recall": null,
+        "unauthorized": [],
+        "out_of_scope_inputs": 0
+      }
+    }
+  }
+]
