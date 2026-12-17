@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 306" width="1000" height="306" role="img" aria-labelledby="title description">
+  <title id="title">The same query one second apart</title>
+  <desc id="description">Alex can see the responder notes and staff bulletin at 09:59:59. At 10:00:00 only the staff bulletin remains. The legal memo never enters either result.</desc>
+  <rect width="1000" height="306" rx="16" fill="#102639"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="17">
+    <path d="M36 25 54 34 36 43 18 34Z" fill="#69f4d3"/>
+    <path d="M18 40 36 49 54 40V47L36 56 18 47Z" fill="#1ebfa1"/>
+    <text fill="#f4fffe" font-weight="bold" font-size="21" x="70" y="49">Alex searches for “orion outage update”</text>
+    <text fill="#c7d9e4" font-size="15" x="966" y="48" text-anchor="end">Staff account   /   Top 2   /   UTC</text>
+    <rect x="22" y="78" width="469" height="172" rx="11" fill="#fff"/>
+    <rect x="509" y="78" width="469" height="172" rx="11" fill="#fff"/>
+    <g font-family="monospace" font-size="23" font-weight="bold" fill="#112537">
+      <text x="44" y="117">09:59:59</text>
+      <text x="531" y="117">10:00:00</text>
+    </g>
+    <g font-size="15" font-weight="bold">
+      <text x="355" y="116" fill="#006656">Grant active</text>
+      <text x="836" y="116" fill="#9a4514">Grant expired</text>
+    </g>
+    <path d="M44 135H468 M531 135H954" fill="none" stroke="#c5d1d7"/>
+    <rect x="43" y="151" width="426" height="36" rx="6" fill="#dcf6ee"/>
+    <g font-family="monospace" font-weight="bold" font-size="16" fill="#03614e">
+      <text x="57" y="174">SEC-07</text>
+      <text x="57" y="220">GEN-01</text>
+      <text x="544" y="174">GEN-01</text>
+    </g>
+    <g fill="#102639">
+      <text x="146" y="174">Orion outage notes</text>
+      <text x="146" y="220">Orion service bulletin</text>
+      <text x="633" y="174">Orion service bulletin</text>
+    </g>
+    <text x="545" y="219" fill="#526b7a" font-size="15">Only the staff role still applies.</text>
+    <text x="30" y="283" fill="#a6e5d8" font-size="16">The legal memo matches all three keywords. It never enters Alex’s ranking pool.</text>
+  </g>
+</svg>
