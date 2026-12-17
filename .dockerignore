@@ -1,0 +1,15 @@
+*
+!requirements.txt
+!answering.py
+!identity.py
+!lab.py
+!ranking.py
+!store.py
+!server.py
+!eligible.sql
+!fixtures.sql
+!replay.html
+!static
+!static/app.js
+!static/app.css
+!static/index.html
