@@ -40,6 +40,6 @@ jobs:
           docker build --tag securerag:ci .
           docker run --rm --detach --read-only --cap-drop ALL --security-opt no-new-privileges --log-driver none --name lab -p 127.0.0.1:8000:8000 securerag:ci
           trap 'docker stop lab >/dev/null' EXIT
-          curl --fail --retry 8 --retry-connrefused --retry-delay 2 http://127.0.0.1:8000/health
+          curl --fail --retry 12 --retry-all-errors --max-time 4 --retry-delay 2 http://127.0.0.1:8000/health
           curl --fail --silent http://127.0.0.1:8000/replay -o /tmp/replay.html
           grep -q 'One second changes' /tmp/replay.html
